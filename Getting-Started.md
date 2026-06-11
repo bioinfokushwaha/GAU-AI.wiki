@@ -1,15 +1,54 @@
 ## Installation Guide
+### System Requirements
 
-## Data Preparation
+GAU-AI has been tested on:
 
-## Breed Identification Module
+* Linux (Ubuntu 20.04+)
 
-## Breed Composition Prediction Module
+### Required Software
 
-## Example Datasets
+* Python 3.10 or later
+* PLINK v1.9 or v2.0
+* ADMIXTURE
+* Git
 
-## Model Training
+### Clone Repository
 
-## Visualization and Reporting
+```bash
+git clone https://github.com/username/GAU-AI.git
+cd GAU-AI
+```
 
-## Frequently Asked Questions
+### Create Environment
+
+```bash
+conda create -n gauai python=3.10
+conda activate gauai
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Verify Installation
+
+```bash
+python test_installation.py
+```
+
+Expected output:
+
+```text
+GAU-AI installation successful
+```
+
+### Optional Dependencies
+
+* Streamlit (Web Interface)
+* Jupyter Notebook
+* GPU-enabled PyTorch
+* XGBoost
+
+
