@@ -3,3 +3,7 @@
 
 
 [Cattle_Genomics_Downstream_Lecture](https://github.com/bioinfokushwaha/GAU-AI/blob/main/IndigauValidation_PPT.pptx)
+
+[Demo Data 1](https://github.com/bioinfokushwaha/GAU-AI/blob/main/PCA_Admix.zip.zip)
+
+[Demo Data 2](https://github.com/bioinfokushwaha/GAU-AI/blob/main/DEMO_CattleData.zip.zip)
